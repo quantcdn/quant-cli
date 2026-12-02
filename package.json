@@ -61,7 +61,8 @@
   },
   "overrides": {
     "diff": "^8.0.3",
-    "serialize-javascript": "^7.0.5"
+    "serialize-javascript": "^7.0.5",
+    "cross-spawn": "^7.1.2"
   },
   "devDependencies": {
     "@quantcdn/edge-conformance": "0.2.0",
